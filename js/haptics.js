@@ -68,7 +68,7 @@
     function updateUI() {
       var enabled = isEnabled();
       if (toggleBtn) {
-        toggleBtn.setAttribute('aria-pressed', enabled ? 'true' : 'false');
+        toggleBtn.setAttribute('aria-checked', enabled ? 'true' : 'false');
         toggleBtn.classList.toggle('is-on', enabled);
         toggleBtn.textContent = enabled ? 'Toy Haptics: On' : 'Toy Haptics: Off';
       }
