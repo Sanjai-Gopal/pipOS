@@ -50,7 +50,7 @@
 
 <body>
   <a class="skip" href="#main">Skip to content</a>
-<div id="bootScreen" class="boot-screen" aria-hidden="true" role="none">
+<div id="bootScreen" class="boot-screen" aria-hidden="true">
  <div class="boot-panel">
   <p class="boot-logo">✦ Pip OS</p>
   <p class="boot-subtitle">Dream Delivery System</p>
@@ -71,8 +71,8 @@
   <div class="desk" aria-hidden="true"></div>
 
   <!-- Full-page Night Flashlight (hidden by default) -->
-  <div id="flashlightOverlay" class="flashlight-overlay" hidden aria-hidden="true" role="none"></div>
-  <div id="flashlightGlow" class="flashlight-glow" hidden aria-hidden="true" role="none"></div>
+  <div id="flashlightOverlay" class="flashlight-overlay" hidden aria-hidden="true"></div>
+  <div id="flashlightGlow" class="flashlight-glow" hidden aria-hidden="true"></div>
 
   <header class="taskbar">
     <a class="start" href="#hello" aria-label="Pip OS Start Menu"><svg viewBox="0 0 20 20" aria-hidden="true">
@@ -181,7 +181,7 @@
           <li role="none"><a href="#shortcuts" class="start-item" role="menuitem"><span class="start-ic" aria-hidden="true">⌨️</span>Keys Cheat Sheet</a></li>
           <li role="none"><button type="button" class="start-item" role="menuitem" data-start-act="fullscreen"><span class="start-ic" aria-hidden="true">⛶</span>Toggle Fullscreen</button></li>
           <li role="none"><button type="button" class="start-item" id="resetLayoutBtn" role="menuitem"><span class="start-ic" aria-hidden="true">🔄</span>Reset Layout</button></li>
-          <li role="none"><button type="button" class="start-item" id="hapticsToggleBtn" role="menuitem" aria-pressed="false"><span class="start-ic" aria-hidden="true">📳</span>Toy Haptics: Off</button></li>
+          <li role="none"><button type="button" class="start-item" id="hapticsToggleBtn" role="menuitemcheckbox" aria-checked="false"><span class="start-ic" aria-hidden="true">📳</span>Toy Haptics: Off</button></li>
           <li role="none"><span id="hapticsStatus" class="start-status-note" aria-live="polite">Haptics off (opt-in)</span></li>
         </ul>
       </div>
