@@ -1378,7 +1378,7 @@ html.js .growth-chart.is-visible .growth-fill { width: calc(var(--progress, 0) *
 .sticker-name {
   margin: 0;
   font: 700 1rem var(--f-head);
-  color: var(--ink);
+  color: #756154;
 }
 .sticker-desc {
   margin: 0;
